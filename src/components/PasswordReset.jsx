@@ -36,7 +36,7 @@ const PasswordReset = () => {
         <img
           src="https://i.pinimg.com/originals/fe/e9/55/fee955a4c443424dd55cf8239698291f.gif"
           alt="background"
-          className="w-full h-full object-cover"
+          className="w-full h-full object-cover filter contrast-125 saturate-120 brightness-90"
         />
         <div className="absolute w-full h-full bg-black/40"></div>
       </div>
